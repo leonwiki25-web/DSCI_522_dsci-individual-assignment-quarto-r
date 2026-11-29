@@ -1,8 +1,22 @@
+## Attribution
+
+This repository, the DSCI 522 individual assignment on reproducible reports
+with Quarto (R), is derived from the DSCI 310 individual assignment template
+repository created by Jordan Bourak and Tiffany Timbers.
+The analysis script, the example report and the data in this repository
+originate from their work, and the original copyright is retained below.
+
+Changes were made to the original material by Sky (Kehan) Sheng,
+including adapting it for DSCI 522 and Quarto, and reworking the
+Docker environment (`Dockerfile`, `docker-compose.yml`), the R package
+management (`renv`), the GitHub Actions workflow, and the documentation.
+
 ## Non-software content
 
-Copyright: Jordan Bourak & Tiffany Timbers
+Copyright: Jordan Bourak & Tiffany Timbers (original work, 2021)  
+Copyright: Sky (Kehan) Sheng (modifications, 2026)
 
-The DSCI 310 individual assignment on reproducible reports is made available under the **Attribution 4.0 International** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). 
+The DSCI 522 individual assignment on reproducible reports is made available under the **Attribution 4.0 International** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 This is a human-readable summary of (and not a substitute for) the [license](https://creativecommons.org/licenses/by/4.0/legalcode).
 
@@ -19,12 +33,12 @@ license terms.
 Under the following terms:
 
 * **Attribution**---You must give appropriate credit (mentioning that
-  your work is derived from work that is Copyright © Software
-  Carpentry and, where practical, linking to
-  http://software-carpentry.org/), provide a [link to the
-  license][cc-by-human], and indicate if changes were made. You may do
-  so in any reasonable manner, but not in any way that suggests the
-  licensor endorses you or your use.
+  your work is derived from work that is Copyright © Jordan Bourak and
+  Tiffany Timbers, and Sky (Kehan) Sheng), provide a
+  [link to the license](https://creativecommons.org/licenses/by/4.0/),
+  and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or
+  your use.
 
 **No additional restrictions**---You may not apply legal terms or
 technological measures that legally restrict others from doing
@@ -43,13 +57,14 @@ Notices:
 
 ## Software
 
-Copyright: Jordan Bourak & Tiffany Timbers
+Copyright: Jordan Bourak & Tiffany Timbers (original work, 2021)  
+Copyright: Sky (Kehan) Sheng (modifications, 2026)
 
 Except where otherwise noted, the software
-provided in the DSCI 310 individual assignment on reproducible reports 
+provided in the DSCI 522 individual assignment on reproducible reports
 is available under the
-[OSI][osi]-approved
-[MIT license][mit-license].
+[OSI](https://opensource.org/)-approved
+[MIT license](https://opensource.org/licenses/mit-license.html).
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the

@@ -1,10 +1,13 @@
 services:
-  # run jupyter notebook inside jupyter 
+  # RStudio in your browser at http://localhost:8787
+  # (username: rstudio, password: password)
   rstudio:
-    image:  ttimbers/dsci-522-individual-assignment-quarto-r:86552dd
+    # The GitHub Actions workflow writes the newest image tag here.
+    image: skysheng7/dsci_522_dsci-individual-assignment-quarto-r:sha-0000000
     ports:
       - "8787:8787"
     volumes:
+      # your repository folder shows up as RStudio's home folder
       - .:/home/rstudio
     environment:
       PASSWORD: password
@@ -12,4 +15,3 @@ services:
       resources:
         limits:
           memory: 5G
-    platform: linux/amd64
