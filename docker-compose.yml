@@ -3,7 +3,7 @@ services:
   # (username: rstudio, password: password)
   rstudio:
     # The GitHub Actions workflow writes the newest image tag here.
-    image: skysheng7/dsci_522_dsci-individual-assignment-quarto-r:sha-0000000
+    image: skysheng7/dsci_522_dsci-individual-assignment-quarto-r:sha-512d931
     ports:
       - "8787:8787"
     volumes:
