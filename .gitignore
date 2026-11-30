@@ -8,3 +8,6 @@
 **.local/
 **.sh_history
 **.quarto/
+
+/.quarto/
+**/*.quarto_ipynb
